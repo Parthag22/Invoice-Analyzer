@@ -1,0 +1,6 @@
+openpyxl>=3.1
+PyPDF2>=3.0
+openai>=1.51
+pydantic>=2.8
+python-dotenv>=1.0
+
